@@ -1,0 +1,16 @@
+[project]
+name = "secure-mcp-tools-server"
+version = "0.1.0"
+description = "Serveur MCP avec passerelle de sécurité : authentification, permissions par rôle, limitation de débit, validation et audit."
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2", "pydantic>=2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
